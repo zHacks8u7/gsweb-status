@@ -4,17 +4,17 @@
     "url": "https://www.gsweb.com.uy/",
     "icon": "https://icons.duckduckgo.com/ip3/www.gsweb.com.uy.ico",
     "slug": "sitio-web",
-    "status": "down",
-    "uptime": "74.77%",
-    "uptimeDay": "96.14%",
-    "uptimeWeek": "99.45%",
+    "status": "up",
+    "uptime": "73.31%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "82.17%",
     "uptimeMonth": "85.09%",
-    "uptimeYear": "74.77%",
-    "time": 1077,
-    "timeDay": 316,
-    "timeWeek": 1085,
-    "timeMonth": 1240,
-    "timeYear": 1077,
+    "uptimeYear": "73.31%",
+    "time": 1075,
+    "timeDay": 971,
+    "timeWeek": 887,
+    "timeMonth": 1269,
+    "timeYear": 1075,
     "dailyMinutesDown": {
       "2026-11-18": 1404,
       "2026-11-17": 1440,
@@ -32,7 +32,8 @@
       "2026-11-05": 1440,
       "2026-11-04": 1440,
       "2026-11-03": 397,
-      "2026-12-14": 56
+      "2026-12-15": 991,
+      "2026-12-14": 806
     }
   }
 ]
